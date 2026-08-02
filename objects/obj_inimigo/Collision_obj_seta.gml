@@ -1,0 +1,1 @@
+direction=other.image_angle
